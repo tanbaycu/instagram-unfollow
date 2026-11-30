@@ -1,0 +1,28 @@
+{
+  "name": "instagram-unfollow",
+  "version": "1.0.0",
+  "description": "Minimalist Manifest V3 extension that scans Instagram followers first, then gradually unfollows non-mutual accounts.",
+  "type": "module",
+  "author": "tanbaycu",
+  "license": "MIT",
+  "homepage": "https://github.com/tanbaycu/instagram-unfollow",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tanbaycu/instagram-unfollow.git"
+  },
+  "keywords": [
+    "instagram",
+    "chrome-extension",
+    "edge-extension",
+    "manifest-v3",
+    "minimalist-ui"
+  ],
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "build": "node scripts/build.mjs",
+    "verify": "node --test \"tests/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
